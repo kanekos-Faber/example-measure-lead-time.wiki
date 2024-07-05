@@ -1,2 +1,0 @@
-example-measure-lead-time,Add wiki 4,kanekos-Faber,https://github.com/kanekos-Faber/example-measure-lead-time/pull/29,develop,add-wiki-4,2024-07-04T10:33:31Z,2024-07-04T10:34:30Z,,2024-07-04T10:34:45Z,1,1
-example-measure-lead-time,Update measure-change-lead-time.yml,kanekos-Faber,https://github.com/kanekos-Faber/example-measure-lead-time/pull/30,develop,main,2024-07-05T00:48:16Z,2024-07-05T00:48:45Z,,2024-07-05T00:48:53Z,5,4
